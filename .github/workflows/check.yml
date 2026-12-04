@@ -13,3 +13,4 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/check-skills.mjs
+      - run: node --test "skills/software-factory/factory-run/tests/*.test.mjs"

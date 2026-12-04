@@ -12,6 +12,7 @@ The skills use the open [Agent Skills](https://agentskills.io/specification) for
 | general | `no-bluff` | Answers only from sources it actually opened, and gives every claim a 1-10 confidence score. |
 | general | `knowledge-gate` | An opt-in quiz before you hand off a coding task. Adapts to what you already know. |
 | engineering | `my-review` | Risk-based review of a pull request or local branch. Every finding carries evidence, and the report goes to you, never posted. |
+| software-factory | `factory-run` | A software factory: takes a task from plain words to verified, reviewed commits on a local branch with no human step, and can then open a draft PR for you to review and merge. Runs in git worktrees on your machine; the model is called through the `claude` CLI. Needs Node 22, git, the `claude` CLI, and `gh` for PRs. Tested with a scripted agent, and run end to end on two real tasks with the live `claude` CLI (both passed first time); the fix loop and the PR step have not run against real services. |
 
 Mods (Claude Code only):
 
@@ -19,7 +20,7 @@ Mods (Claude Code only):
 |---|---|
 | `read-aloud` | A button above the prompt that reads Claude's last reply out loud. macOS; best with Apple Silicon (Kokoro voice). |
 
-Categories are listed in [CATEGORIES.md](CATEGORIES.md), with the rules for where a new skill goes. Software-factory and media categories will appear when the first skill for them is added.
+Categories are listed in [CATEGORIES.md](CATEGORIES.md), with the rules for where a new skill goes. The media category will appear when its first skill is added.
 
 ## Install
 

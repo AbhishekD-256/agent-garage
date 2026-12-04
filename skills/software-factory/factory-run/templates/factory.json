@@ -1,0 +1,9 @@
+{
+  "verify": { "setup": null, "test": null, "lint": null, "build": null },
+  "git": { "integrationBranch": "factory/integration" },
+  "gates": { "spec": false, "merge": false },
+  "limits": { "maxFixRounds": 2, "agentCallUsd": 2, "taskUsd": 8, "runUsd": 25, "stageMinutes": 20 },
+  "models": { "analyse": "sonnet", "spec": "opus", "build": "sonnet", "verify": "sonnet", "review": "opus" },
+  "agent": { "command": null },
+  "ship": { "enabled": false, "remote": "origin", "base": null, "draft": true, "expectOwner": null, "expectHost": "github.com", "expectAccount": null, "secretScan": true, "ghCommand": "gh" }
+}

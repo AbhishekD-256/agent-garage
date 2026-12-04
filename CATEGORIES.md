@@ -9,7 +9,7 @@ This file is the controlled list. A category that is not here does not exist.
 |---|---|---|---|
 | `general` | Skills that are not tied to software or media: interviews, grilling, quizzes, sourced research, decision support, handoffs, summaries, writing | quiz-me, knowledge-gate, no-bluff | decision-matrix, pre-mortem, compare-options, handoff, write-readme |
 | `engineering` | Single-purpose software work: **specs, PRDs, tickets**, code review, debugging, TDD, refactoring, PRs | my-review | spec-write, spec-to-tickets, debugging, tdd |
-| `software-factory` | **Orchestrators** that chain several skills and agents from spec to shipped software | (none yet) | factory-run, factory-plan-to-pr, factory-review-gate |
+| `software-factory` | **Orchestrators** that chain several skills and agents from spec to shipped software | factory-run | factory-plan-to-pr, factory-review-gate |
 | `media` | Video editing, animation and photo editing | (none yet) | video-cut-silence, video-subtitles, animation-storyboard, photo-batch-retouch |
 
 Outside the categories:
