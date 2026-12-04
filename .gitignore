@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+*~
+*.swp
+node_modules/
+.claude-plugin/types/
+.mcpb-cache/
+
+# Personal learning log written by knowledge-gate; never publish
+skills/general/knowledge-gate/knowledge-log.md

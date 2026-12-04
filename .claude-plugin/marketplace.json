@@ -1,0 +1,20 @@
+{
+  "name": "agent-garage",
+  "owner": {
+    "name": "AbhishekD-256",
+    "url": "https://github.com/AbhishekD-256"
+  },
+  "description": "Skills, agents and mods for building software and making media.",
+  "plugins": [
+    {
+      "name": "agent-garage",
+      "source": "./",
+      "description": "All published skills: interviews, sourced research, knowledge checks and code review."
+    },
+    {
+      "name": "read-aloud",
+      "source": "./mods/read-aloud",
+      "description": "Claude Code mod: a button that reads Claude's last reply aloud (macOS)."
+    }
+  ]
+}

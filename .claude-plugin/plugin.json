@@ -1,0 +1,19 @@
+{
+  "name": "agent-garage",
+  "version": "0.1.0",
+  "description": "Skills for building software and making media: interviews, sourced research, code review and more.",
+  "author": {
+    "name": "AbhishekD-256",
+    "url": "https://github.com/AbhishekD-256"
+  },
+  "homepage": "https://github.com/AbhishekD-256/agent-garage",
+  "repository": "https://github.com/AbhishekD-256/agent-garage",
+  "license": "MIT",
+  "keywords": ["skills", "interview", "research", "code-review", "agent-skills"],
+  "skills": [
+    "./skills/general/knowledge-gate",
+    "./skills/general/no-bluff",
+    "./skills/general/quiz-me",
+    "./skills/engineering/my-review"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "read-aloud",
+  "version": "0.2.0",
+  "description": "Click a button above the prompt to hear Claude's last reply read out loud, with the Kokoro neural voice when installed, else the Mac's own voice.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "engine": {
+      "type": "string",
+      "title": "Speech engine",
+      "description": "auto uses Kokoro when it is installed and the Mac's voice otherwise; kokoro or say forces one.",
+      "options": ["auto", "kokoro", "say"],
+      "default": "auto"
+    },
+    "kokoroVoice": {
+      "type": "string",
+      "title": "Kokoro voice",
+      "description": "Name of a Kokoro voice, such as af_bella, af_heart, am_michael or bf_emma.",
+      "default": "af_bella"
+    },
+    "kokoroSpeed": {
+      "type": "number",
+      "title": "Kokoro speed",
+      "description": "Speaking speed as a multiplier: 1 is normal, 1.2 is a fifth faster.",
+      "default": 1
+    },
+    "kokoroPython": {
+      "type": "string",
+      "title": "Kokoro Python",
+      "description": "Full path of the Python that has kokoro-mlx installed. Leave empty to use ~/kokoro-demo/bin/python.",
+      "default": ""
+    },
+    "voice": {
+      "type": "string",
+      "title": "Mac voice",
+      "description": "Name of a macOS voice, used when Kokoro is not. Leave empty for the best downloaded Premium voice, else Samantha. See the list with: say -v '?'",
+      "default": ""
+    },
+    "rate": {
+      "type": "number",
+      "title": "Mac voice speed",
+      "description": "Words per minute for the Mac voice. 0 uses the system speed (about 175).",
+      "default": 0
+    }
+  }
+}
